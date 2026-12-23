@@ -3,6 +3,7 @@
 [![CI & Release](https://github.com/arrteann/jadx-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/arrteann/jadx-mcp/actions/workflows/ci.yml)
 [![Latest Release](https://img.shields.io/github/v/release/arrteann/jadx-mcp)](https://github.com/arrteann/jadx-mcp/releases/latest)
 [![License](https://img.shields.io/github/license/arrteann/jadx-mcp)](LICENSE)
+[![arrteann/jadx-mcp MCP server](https://glama.ai/mcp/servers/arrteann/jadx-mcp/badges/score.svg)](https://glama.ai/mcp/servers/arrteann/jadx-mcp)
 
 An ultra-lightweight (~92 KB), zero-dependency **Model Context Protocol (MCP)** server plugin for [JADX](https://github.com/skylot/jadx).
 
